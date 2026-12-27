@@ -54,18 +54,7 @@ Simulated IT PMO data (not real company data).
 - Gross margin is 37.7%, but Business Analysis (19.5%), Security and Design earn much less.
 - Three clients bring 51% of revenue.
 
-## Repository structure
-```
-.
-|-- README.md
-|-- IT_PMO_Dashboard_Final.xlsx      Final workbook (Home, Raw_Data, Cleaned_Data, Cleaning_Log, Pivots, Dashboard, Insights)
-|-- data/
-|   |-- IT_PMO_Uncleaned_Dataset_25K.xlsx
-|   `-- IT_Project_Management_Cleaned_Dataset_25K.xlsx
-`-- images/
-    |-- dashboard.png
-    `-- home.png
-```
+
 
 ## How to use
 1. Download `IT_PMO_Dashboard_Final.xlsx` and open it in Excel (Microsoft 365 or Excel 2019+).
@@ -77,4 +66,4 @@ Excel, Power Query, PivotTables, Slicers, GETPIVOTDATA, SUMIFS / COUNTIFS, INDEX
 
 ## Author
 Keerthana A | Aspiring Data Analyst
-LinkedIn: add your profile link here
+LinkedIn: https://www.linkedin.com/in/keerthana-anbusekar-1b109127b/
